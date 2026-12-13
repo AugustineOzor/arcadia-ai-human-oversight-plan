@@ -48,7 +48,3 @@
 - Escalation design with tested scenarios
 - Measuring whether oversight works, not just whether it exists
 
-## Author
-
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
